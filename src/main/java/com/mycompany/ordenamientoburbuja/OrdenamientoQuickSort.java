@@ -22,17 +22,17 @@ public class OrdenamientoQuickSort {
         imprimirArreglo(arreglo);
 
         /*--- EXPRESIÓN ALGEBRAICA (T(n)) ---
-         * En Quicksort, la complejidad depende de la división del arreglo.
-         * En el caso promedio, el arreglo se divide a la mitad en cada paso:
-         * T(n) = 2T(n/2) + n. 
-         * Esto suma un esfuerzo aproximado de: T(n) = n * log2(n).
-         *
-         * --- NOTACIÓN ASINTÓTICA Y JUSTIFICACIÓN ---
-         * Notación: O(n log n)
-         * Justificación: Quicksort divide el problema en sub-problemas más pequeños 
-         * de forma logarítmica (log n niveles). En cada nivel se comparan n elementos. 
-         * Aunque en el peor caso puede ser O(n²), su comportamiento estándar y 
-         * más eficiente es O(n log n).
+          En Quicksort, la complejidad depende de la división del arreglo.
+          En el caso promedio, el arreglo se divide a la mitad en cada paso:
+          T(n) = 2T(n/2) + n. 
+          Esto suma un esfuerzo aproximado de: T(n) = n * log2(n).
+         
+          --- NOTACIÓN ASINTÓTICA Y JUSTIFICACIÓN ---
+          Notación: O(n log n)
+          Justificación: Quicksort divide el problema en sub-problemas más pequeños 
+          de forma logarítmica (log n niveles). En cada nivel se comparan n elementos. 
+          Aunque en el peor caso puede ser O(n²), su comportamiento estándar y 
+          más eficiente es O(n log n).
          */
     }
 
